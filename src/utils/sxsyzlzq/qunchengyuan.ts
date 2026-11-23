@@ -387,7 +387,7 @@ export const member = [{
     time: "20261107",
     remark: ""
 }, {
-    name: "99醉樽觞",
+    name: "199醉樽觞",
     time: "20261107",
     remark: ""
 }, {
@@ -628,10 +628,6 @@ export const member = [{
     remark: ""
 }, {
     name: "巧克力椰",
-    time: "20261107",
-    remark: ""
-}, {
-    name: "无言",
     time: "20261107",
     remark: ""
 }, {
