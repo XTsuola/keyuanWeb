@@ -467,10 +467,6 @@ export const member = [{
     time: "20261107",
     remark: ""
 }, {
-    name: "诗中梧桐.有凤来栖",
-    time: "20261107",
-    remark: ""
-}, {
     name: "阿七",
     time: "20261107",
     remark: ""
@@ -490,10 +486,6 @@ export const member = [{
     name: "律师",
     time: "20261107",
     remark: "律师大佬"
-}, {
-    name: "阿疯",
-    time: "20261107",
-    remark: ""
 }, {
     name: "156佳音",
     time: "20261107",
@@ -551,7 +543,7 @@ export const member = [{
     time: "20261107",
     remark: ""
 }, {
-    name: "倾城，全职代打",
+    name: "513倾城，全职代打",
     time: "20261107",
     remark: ""
 }, {
@@ -632,6 +624,10 @@ export const member = [{
     remark: ""
 }, {
     name: "苏奥然",
+    time: "20261107",
+    remark: ""
+}, {
+    name: "李坤臻",
     time: "20261107",
     remark: ""
 }]
