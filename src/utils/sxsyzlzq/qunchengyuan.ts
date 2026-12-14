@@ -71,10 +71,6 @@ export const member = [{
     time: "20261107",
     remark: ""
 }, {
-    name: "800万废物迅",
-    time: "20261107",
-    remark: ""
-}, {
     name: "阿攀",
     time: "20261107",
     remark: ""
