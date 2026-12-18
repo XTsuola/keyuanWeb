@@ -18,7 +18,7 @@ export const dongshenshitu = [
         { cost: 3, name: "寒风血刃", level: 21 },
         { cost: 4, name: "不息之灵", level: 20 },
         { cost: 5, name: "永夜女王", level: 23 },
-        { cost: 5, name: "寒风魔将·塞古斯", level: 22 },
+        { cost: 5, name: "寒风魔将·赛古斯", level: 22 },
         { cost: 6, name: "王座巫妖", level: 21 },
     ],
 ];
@@ -68,7 +68,7 @@ export const chanyigu = [
     ],
     [ // 橙卡：（3张）、（16.33级）
         { cost: 3, name: "流岚刃·琳", level: 18 },
-        { cost: 4, name: "雪域春光·凛", level: 17 },
+        { cost: 4, name: "雪域之光·凛", level: 17 },
         { cost: 4, name: "悟能禅杖", level: 14 },
     ],
 ];

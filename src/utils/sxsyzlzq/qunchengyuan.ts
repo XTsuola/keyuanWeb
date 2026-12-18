@@ -435,10 +435,6 @@ export const member = [{
     time: "20261107",
     remark: ""
 }, {
-    name: "星空",
-    time: "20261107",
-    remark: ""
-}, {
     name: "51区-布衣",
     time: "20261107",
     remark: ""
@@ -624,6 +620,14 @@ export const member = [{
     remark: ""
 }, {
     name: "李坤臻",
+    time: "20261107",
+    remark: ""
+}, {
+    name: "Prul",
+    time: "20261107",
+    remark: ""
+}, {
+    name: "空城",
     time: "20261107",
     remark: ""
 }]

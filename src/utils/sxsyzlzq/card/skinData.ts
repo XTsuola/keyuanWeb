@@ -2510,7 +2510,7 @@ export default [
     {
         "id": 115,
         "cardId": 693,
-        "name": "无头骑士·塞古斯",
+        "name": "无头骑士·赛古斯",
         "zhenyin": 7,
         "cost": 5,
         "skill": "寒夜冲锋",
@@ -2529,7 +2529,7 @@ export default [
     {
         "id": 116,
         "cardId": 693,
-        "name": "寒霜幽将·塞古斯",
+        "name": "寒霜幽将·赛古斯",
         "zhenyin": 7,
         "cost": 5,
         "skill": "聚霜",
@@ -2548,7 +2548,7 @@ export default [
     {
         "id": 117,
         "cardId": 693,
-        "name": "索魂者·塞古斯",
+        "name": "索魂者·赛古斯",
         "zhenyin": 7,
         "cost": 5,
         "skill": "索魂",

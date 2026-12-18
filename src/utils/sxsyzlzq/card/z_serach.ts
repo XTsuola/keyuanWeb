@@ -955,7 +955,7 @@ export const cardData: CardData[] = [
     },
     {
         "id": 67,
-        "name": "月光祭司",
+        "name": "月光祭祀",
         "zhenyin": 1,
         "quality": 3,
         "cost": 4,
@@ -1455,7 +1455,7 @@ export const cardData: CardData[] = [
     },
     {
         "id": 100,
-        "name": "学仆-基础型",
+        "name": "学仆-基本型",
         "zhenyin": 2,
         "quality": 1,
         "cost": 0,
@@ -2389,7 +2389,7 @@ export const cardData: CardData[] = [
         "tag": "",
         "att": 0,
         "life": 0,
-        "effect": "消灭敌方单位，获得2个19/19学仆-基础型-lv24"
+        "effect": "消灭敌方单位，获得2个19/19学仆-基本型-lv24"
     },
     {
         "id": 167,
@@ -4311,7 +4311,7 @@ export const cardData: CardData[] = [
     },
     {
         "id": 300,
-        "name": "雪域春光·凛",
+        "name": "雪域之光·凛",
         "zhenyin": 3,
         "quality": 4,
         "cost": 4,
@@ -9971,7 +9971,7 @@ export const cardData: CardData[] = [
     },
     {
         "id": 693,
-        "name": "寒风魔将·塞古斯",
+        "name": "寒风魔将·赛古斯",
         "zhenyin": 7,
         "quality": 4,
         "cost": 5,
