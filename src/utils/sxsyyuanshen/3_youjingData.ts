@@ -20,7 +20,7 @@ export const youjingVersions = [
 ];
 
 export function parseBoss(raw: string) {
-    const sep = raw.includes("·") ? "·" : "・";
+    const sep = raw.includes("·") ? "·" : "·";
     const index = raw.lastIndexOf(sep);
     if (index <= 0) return { name: raw, title: "" };
     return { name: raw.slice(0, index), title: raw.slice(index + sep.length) };
@@ -129,8 +129,8 @@ export const youjingList: YoujingPeriod[] = [
         name: "栗烈之役",
         start: "2026.07.08",
         end: "2026.08.11",
-        bosses4: ["先驱秘源统辖阵列之影・集群", "深黯魇语之主·利爪", "秘源机兵构型械·利爪"],
-        bosses5: ["先驱秘源统辖阵列之影・蜂巢意志", "深黯魇语之主·袭掠锋刃", "秘源机兵构型械·裂解剪钳"]
+        bosses4: ["先驱秘源统辖阵列之影·集群", "深黯魇语之主·利爪", "秘源机兵构型械·利爪"],
+        bosses5: ["先驱秘源统辖阵列之影·蜂巢意志", "深黯魇语之主·袭掠锋刃", "秘源机兵构型械·裂解剪钳"]
     },
     {
         period: 11,
@@ -147,8 +147,8 @@ export const youjingList: YoujingPeriod[] = [
         name: "烁煌之役",
         start: "2026.09.30",
         end: "2026.11.03",
-        bosses4: ["历经百战的矮灵雕刻师・斧凿", "秘源机兵统御械・疾攻", "游雪的护刃・复奏"],
-        bosses5: ["历经百战的矮灵雕刻师・运风成斤", "秘源机兵统御械・毁灭武装", "游雪的护刃・不绝余音"]
+        bosses4: ["历经百战的矮灵雕刻师·斧凿", "秘源机兵统御械·疾攻", "游雪的护刃·复奏"],
+        bosses5: ["历经百战的矮灵雕刻师·运风成斤", "秘源机兵统御械·毁灭武装", "游雪的护刃·不绝余音"]
     },
     {
         period: 13,
@@ -158,5 +158,14 @@ export const youjingList: YoujingPeriod[] = [
         end: "2026.12.15",
         bosses4: ["浪涛锚定者·奋进", "铁甲熔火帝皇·急袭", "蕴光月守宫·冥顽"],
         bosses5: ["浪涛锚定者·狂飙突噬", "铁甲熔火帝皇·敕命远征", "蕴光月守宫·根牙磐错"]
+    },
+    {
+        period: 14,
+        version: "7.2",
+        name: "霜锋之役",
+        start: "2026.12.23",
+        end: "2026.01.26",
+        bosses4: ["嵌合海盘兽·xx", "游雪的护刃·复奏", "历经百战的凛狼·韧魂"],
+        bosses5: ["嵌合海盘兽·恒质几丁", "游雪的护刃·不绝余音", "历经百战的凛狼·极寒冰魄"]
     },
 ];
